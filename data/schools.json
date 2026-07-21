@@ -20,9 +20,18 @@
     "academicSignal": "Grade 9 merit value above national average in prior check.",
     "decisionNote": "Strong if preschool-friend continuity matters, but difficult without sibling priority.",
     "sources": [
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=55124975" },
-      { "label": "Göteborg placement statistics", "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779" }
-    ]
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=55124975"
+      },
+      {
+        "label": "Göteborg placement statistics",
+        "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Herrgårdsskolan",
@@ -45,9 +54,18 @@
     "academicSignal": "Grade 6 national-test signal above national averages in prior check.",
     "decisionNote": "Best quality signal among the main municipal options; competitive but less sibling-dominated than Jättestensskolan.",
     "sources": [
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=62479729" },
-      { "label": "Göteborg placement statistics", "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779" }
-    ]
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=62479729"
+      },
+      {
+        "label": "Göteborg placement statistics",
+        "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Taubeskolan",
@@ -70,9 +88,18 @@
     "academicSignal": "Strong English/Swedish signal in prior check; maths slightly below national average.",
     "decisionNote": "Best admission safety in preferred Eriksberg direction; visit because parent satisfaction is weak.",
     "sources": [
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=11099088" },
-      { "label": "Göteborg placement statistics", "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779" }
-    ]
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=11099088"
+      },
+      {
+        "label": "Göteborg placement statistics",
+        "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Lerlyckeskolan",
@@ -95,9 +122,18 @@
     "academicSignal": "Good grade 6 national-test signal in prior check.",
     "decisionNote": "Worth considering if moving close; watch building/pavilion uncertainty.",
     "sources": [
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=48653651" },
-      { "label": "Göteborg placement statistics", "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779" }
-    ]
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=48653651"
+      },
+      {
+        "label": "Göteborg placement statistics",
+        "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Bjurslättsskolan",
@@ -120,9 +156,18 @@
     "academicSignal": "Mixed.",
     "decisionNote": "Realistic municipal backup; weaker F0/parent quality signal.",
     "sources": [
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=37407044" },
-      { "label": "Göteborg placement statistics", "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779" }
-    ]
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=37407044"
+      },
+      {
+        "label": "Göteborg placement statistics",
+        "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Bräckeskolan",
@@ -145,9 +190,18 @@
     "academicSignal": "Around/above national average in some grade 6 tests in prior check.",
     "decisionNote": "Admission-safe but not quality-first; building project noted in prior research.",
     "sources": [
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=29466561" },
-      { "label": "Göteborg placement statistics", "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779" }
-    ]
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=29466561"
+      },
+      {
+        "label": "Göteborg placement statistics",
+        "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20198213310779"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Innovitaskolan St Jörgen",
@@ -170,10 +224,22 @@
     "academicSignal": "Grade 9 merit value above national average in prior check; grade 6/9 tests mixed.",
     "decisionNote": "Serious private backup if queue is valid for F0/grundskola; not clearly better than Herrgård/Jättesten on public rating data.",
     "sources": [
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=27265374" },
-      { "label": "Innovitaskolan admissions", "url": "https://innovitaskolan.se/st-jorgen/antagning/" },
-      { "label": "Innovitaskolan queue", "url": "https://innovitaskolan.se/st-jorgen/koanmalan/" }
-    ]
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/skolenhet?schoolUnitID=27265374"
+      },
+      {
+        "label": "Innovitaskolan admissions",
+        "url": "https://innovitaskolan.se/st-jorgen/antagning/"
+      },
+      {
+        "label": "Innovitaskolan queue",
+        "url": "https://innovitaskolan.se/st-jorgen/koanmalan/"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Fridaskolan Kvillebäcken",
@@ -196,9 +262,18 @@
     "academicSignal": "Good private-school reputation; verify current data before use.",
     "decisionNote": "Good school to list in app, but not realistic for this user with queue 400.",
     "sources": [
-      { "label": "Fridaskolan queue FAQ", "url": "https://fridautbildning.se/vanlig-fraga/hur-staller-man-sig-i-ko-till-frida-och-hur-fungerar-det/" },
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/" }
-    ]
+      {
+        "label": "Fridaskolan queue FAQ",
+        "url": "https://fridautbildning.se/vanlig-fraga/hur-staller-man-sig-i-ko-till-frida-och-hur-fungerar-det/"
+      },
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Ebba Petterssons Privatskola",
@@ -221,9 +296,18 @@
     "academicSignal": "Strong reputation; public ratings need import in v0.2.",
     "decisionNote": "Important city-wide private option, but likely commute-heavy from Hisingen.",
     "sources": [
-      { "label": "School website", "url": "https://ebbapettersson.se/" },
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/" }
-    ]
+      {
+        "label": "School website",
+        "url": "https://ebbapettersson.se/"
+      },
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "IES Södra Änggården",
@@ -246,9 +330,18 @@
     "academicSignal": "Newer/specific campus data may be limited; verify opening-stage grades.",
     "decisionNote": "Important expat option; check actual F0 availability for autumn 2027.",
     "sources": [
-      { "label": "IES Södra Änggården", "url": "https://engelska.se/our-schools/sodraanggarden/" },
-      { "label": "Göteborg private-school form/info", "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20221018102258134" }
-    ]
+      {
+        "label": "IES Södra Änggården",
+        "url": "https://engelska.se/our-schools/sodraanggarden/"
+      },
+      {
+        "label": "Göteborg private-school form/info",
+        "url": "https://goteborg.se/wps/portal?uri=gbglnk%3A20221018102258134"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Göteborgs Högre Samskola / Lilla Samskolan",
@@ -271,9 +364,18 @@
     "academicSignal": "Strong public rating signal from prior check.",
     "decisionNote": "Very attractive, but low practical chance without strong queue/preschool/sibling position.",
     "sources": [
-      { "label": "Samskolan admissions", "url": "https://www.samskolan.se/kontakt/ansokan/ansokan-detaljer/" },
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/" }
-    ]
+      {
+        "label": "Samskolan admissions",
+        "url": "https://www.samskolan.se/kontakt/ansokan/ansokan-detaljer/"
+      },
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "ISGR",
@@ -281,7 +383,7 @@
     "grades": "F–9",
     "area": "Centrum / international",
     "address": "Göteborg",
-    "lat": 57.700,
+    "lat": 57.7,
     "lng": 11.967,
     "profile": "International / Swedish-English",
     "qualityScore": 86,
@@ -296,9 +398,18 @@
     "academicSignal": "Strong later academic signal in prior check.",
     "decisionNote": "Good if international profile matters; not the simplest Hisingen F0 plan.",
     "sources": [
-      { "label": "ISGR admissions", "url": "https://isgr.se/admissions/national-admissions/" },
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/" }
-    ]
+      {
+        "label": "ISGR admissions",
+        "url": "https://isgr.se/admissions/national-admissions/"
+      },
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Vittra Kronhusparken",
@@ -321,9 +432,18 @@
     "academicSignal": "Mixed public rating signal in prior check.",
     "decisionNote": "Useful backup, not top quality-first choice.",
     "sources": [
-      { "label": "Vittra queue", "url": "https://vittra.se/kronhusparken/koanmalan/" },
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/" }
-    ]
+      {
+        "label": "Vittra queue",
+        "url": "https://vittra.se/kronhusparken/koanmalan/"
+      },
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Montessoriskolan Casa",
@@ -346,9 +466,18 @@
     "academicSignal": "Good parent signal in prior check.",
     "decisionNote": "Good if Montessori is desired; commute can be heavy from Hisingen.",
     "sources": [
-      { "label": "Casa admission principles", "url": "https://casagbg.se/ansokan-och-koprinciper/" },
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/" }
-    ]
+      {
+        "label": "Casa admission principles",
+        "url": "https://casagbg.se/ansokan-och-koprinciper/"
+      },
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   },
   {
     "name": "Montessoriskolan Centrum",
@@ -357,7 +486,7 @@
     "area": "Centrum",
     "address": "Göteborg",
     "lat": 57.704,
-    "lng": 11.970,
+    "lng": 11.97,
     "profile": "Montessori",
     "qualityScore": 76,
     "admissionScore": 25,
@@ -371,8 +500,17 @@
     "academicSignal": "Good public rating signal in prior check.",
     "decisionNote": "Potentially good, but queue and commute matter.",
     "sources": [
-      { "label": "Montessoriskolan Centrum interest form", "url": "https://www.montessoriskolancentrum.se/intresseanmalan/" },
-      { "label": "Skolverket / Utbildningsguiden", "url": "https://utbildningsguiden.skolverket.se/" }
-    ]
+      {
+        "label": "Montessoriskolan Centrum interest form",
+        "url": "https://www.montessoriskolancentrum.se/intresseanmalan/"
+      },
+      {
+        "label": "Skolverket / Utbildningsguiden",
+        "url": "https://utbildningsguiden.skolverket.se/"
+      }
+    ],
+    "dataYear": 2026,
+    "lastVerified": "July 2026",
+    "verificationNote": "Demo data seeded from public sources; verify before application decisions."
   }
 ]

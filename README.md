@@ -1,4 +1,4 @@
-# Gothenburg School Guide — MVP v0.2
+# Gothenburg School Guide — MVP v0.3
 
 A lightweight static web app for expat families comparing F0/F–9 school options in Gothenburg.
 
@@ -10,6 +10,7 @@ A lightweight static web app for expat families comparing F0/F–9 school option
 - Simple rating and admission-realism bar charts.
 - Address-based nearby suggestions using a small built-in set of example address coordinates.
 - Source links on each school card.
+- Visible **Data year** and **Last verified** field on every school card, nearby card and comparison card.
 - Expat guide section explaining municipal versus fristående school applications.
 
 ## Important limitations
@@ -77,3 +78,11 @@ The included `render.yaml` is a starting point for Blueprint deployment.
 - Added a visible **Sort by** selector: Quality / rating, Nearby fit for Långströmsgatan F0, Admission realism, and Name.
 - Added an explanatory sort note so admission-safe schools are not mistaken for best-rated schools.
 - Private-school view now ranks by quality by default, so Innovitaskolan no longer appears above Ebba Pettersson unless the user intentionally chooses a proximity/admission-oriented sort.
+
+
+## v0.3 changes
+
+- Added `dataYear`, `lastVerified`, and `verificationNote` fields to every school record in `data/schools.json`.
+- Added a visible **Data year** and **Last verified** panel to directory cards, nearby-result cards and comparison cards.
+- Updated footer and app labels from v0.2 to v0.3.
+

@@ -147,6 +147,20 @@ input:focus, select:focus { outline: 3px solid rgba(40,75,99,.16); border-color:
 .badge { padding: 6px 9px; border-radius: 999px; background: #eef3f2; color: #27474b; font-size: .82rem; font-weight: 800; }
 .badge.warn { background: #fff1dd; color: #874500; }
 .badge.good { background: #e8f3ed; color: var(--good); }
+.data-freshness {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin: 10px 0 12px;
+  padding: 9px 10px;
+  border: 1px solid #e7efe9;
+  border-radius: 14px;
+  background: #f7faf8;
+  color: var(--muted);
+  font-size: .78rem;
+  line-height: 1.35;
+}
+.data-freshness strong { color: var(--ink); }
 .card-meta { color: var(--muted); line-height: 1.45; margin: 0 0 14px; }
 .metric-row { display: flex; justify-content: space-between; gap: 14px; padding: 8px 0; border-top: 1px solid #f0e8dc; }
 .metric-row span:first-child { color: var(--muted); }

@@ -44,6 +44,16 @@ function sourceLinks(school) {
     .join(" · ");
 }
 
+function dataFreshness(school) {
+  const year = school.dataYear || "Unknown";
+  const verified = school.lastVerified || "Not verified";
+  return `
+    <div class="data-freshness" title="Ratings and admission data are year-specific and should be refreshed when new annual data is available.">
+      <span>Data year: <strong>${year}</strong></span>
+      <span>Last verified: <strong>${verified}</strong></span>
+    </div>
+  `;
+}
 
 function nearbyFitScore(school) {
   const home = knownAddresses[0];
@@ -90,6 +100,7 @@ function schoolCard(school) {
         <span class="badge">${school.grades}</span>
         <span class="badge">${school.profile}</span>
       </div>
+      ${dataFreshness(school)}
       <div class="metric-row"><span>Quality score</span><strong>${school.qualityScore}/100</strong></div>
       <div class="metric-row"><span>Admission realism</span><strong>${school.admissionScore}/100</strong></div>
       <div class="metric-row"><span>F0 satisfaction</span><strong>${fmt(school.f0Satisfaction)}</strong></div>
@@ -138,6 +149,7 @@ function renderNearby() {
           <p class="eyebrow">Rank ${index + 1}</p>
           <h3>${s.name}</h3>
           <p class="card-meta">${s.area} · ${s.type} · ${s.grades}</p>
+          ${dataFreshness(s)}
           <p>${s.decisionNote}</p>
           <div class="badges">
             <span class="badge">Quality ${s.qualityScore}</span>
@@ -200,6 +212,7 @@ function renderCompare() {
         <article class="compare-card">
           <h3>${s.name}</h3>
           <p class="card-meta">${s.area} · ${s.type} · ${s.grades}</p>
+          ${dataFreshness(s)}
           ${bar("F0 satisfaction", s.f0Satisfaction, 10)}
           ${bar("Trygghet", s.safety, 10)}
           ${bar("Studiero", s.studyPeace, 10)}
