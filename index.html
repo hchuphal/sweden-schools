@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gothenburg School Guide</title>
+  <meta name="description" content="A first-version school-choice web app for expat families in Gothenburg." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">
+        <span class="brand-mark">G</span>
+        <span>Gothenburg School Guide</span>
+      </div>
+      <div class="nav-links">
+        <a href="#nearby">Nearby</a>
+        <a href="#compare">Compare</a>
+        <a href="#guide">Guide</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <div>
+        <p class="eyebrow">MVP v0.1 · F0/F–9 · Göteborg</p>
+        <h1>Find realistic school choices for expat families in Gothenburg.</h1>
+        <p class="lede">Search schools, compare ratings, understand municipal versus fristående admissions, and get nearby suggestions from an address.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#nearby">Find nearby schools</a>
+          <a class="button secondary" href="#compare">Compare schools</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p class="card-label">Example strategy</p>
+        <h2>Långströmsgatan 6</h2>
+        <p>Start with social continuity and realistic admission, then compare quality signals.</p>
+        <div class="mini-rank">
+          <span>1</span><strong>Jättestensskolan</strong><small>friends + F–9</small>
+        </div>
+        <div class="mini-rank">
+          <span>2</span><strong>Herrgårdsskolan</strong><small>quality + Lindholmen</small>
+        </div>
+        <div class="mini-rank">
+          <span>3</span><strong>Taubeskolan</strong><small>admission safety</small>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="directory">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Directory</p>
+          <h2>Top schools to track</h2>
+        </div>
+        <p class="section-note">Demo data is seeded from official/public sources and should be verified before application decisions.</p>
+      </div>
+
+      <div class="filters">
+        <label>
+          School search
+          <input id="schoolSearch" type="search" placeholder="Search by school name, area, profile…" />
+        </label>
+        <label>
+          Type
+          <select id="typeFilter">
+            <option value="all">All types</option>
+            <option value="Municipal">Municipal</option>
+            <option value="Fristående">Fristående / private</option>
+          </select>
+        </label>
+        <label>
+          Grade coverage
+          <select id="gradeFilter">
+            <option value="all">All</option>
+            <option value="F–6">F–6</option>
+            <option value="F–9">F–9</option>
+            <option value="6–9">6–9</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="schoolGrid" class="school-grid"></div>
+    </section>
+
+    <section class="section panel" id="nearby">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Address search</p>
+          <h2>Find nearby realistic options</h2>
+        </div>
+        <p class="section-note">This MVP uses a simple built-in address matcher for a few Gothenburg examples. A production version should use geocoding and route distance.</p>
+      </div>
+
+      <div class="address-tool">
+        <label>
+          Enter an address
+          <input id="addressInput" type="text" value="Långströmsgatan 6, Göteborg" placeholder="Example: Långströmsgatan 6, Göteborg" />
+        </label>
+        <button id="findNearbyBtn" class="button primary" type="button">Find schools</button>
+      </div>
+      <div id="nearbyResults" class="nearby-results"></div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Comparison</p>
+          <h2>Compare up to three schools</h2>
+        </div>
+      </div>
+
+      <div class="compare-inputs">
+        <input class="compareSchool" list="schoolNames" value="Jättestensskolan" />
+        <input class="compareSchool" list="schoolNames" value="Herrgårdsskolan" />
+        <input class="compareSchool" list="schoolNames" value="Innovitaskolan St Jörgen" />
+        <datalist id="schoolNames"></datalist>
+        <button id="compareBtn" class="button primary" type="button">Compare</button>
+      </div>
+      <div id="compareOutput" class="compare-output"></div>
+    </section>
+
+    <section class="section panel" id="guide">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Expat guide</p>
+          <h2>How Swedish school choice works</h2>
+        </div>
+      </div>
+      <div class="guide-grid">
+        <article>
+          <h3>F0 means förskoleklass</h3>
+          <p>Förskoleklass is the transition year before grade 1. Many schools list it as “F” or “F–6 / F–9”.</p>
+        </article>
+        <article>
+          <h3>Municipal schools</h3>
+          <p>Göteborg municipal placement is based on the city’s rules, normally including sibling priority, relative proximity, absolute proximity, then lottery when needed.</p>
+        </article>
+        <article>
+          <h3>Fristående schools</h3>
+          <p>Private/independent schools are applied to directly. Queue date, sibling priority, and sometimes own preschool priority matter. Moving close usually does not help unless the school’s rules say so.</p>
+        </article>
+        <article>
+          <h3>Private acceptance + public application</h3>
+          <p>Families can often keep a private-school offer while still wishing for a municipal school, but should clearly tell the municipality if they still want municipal placement.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built as MVP v0.1. Data must be refreshed and verified before live public use.</p>
+    <p><a href="./README.md">README</a> · Sources are listed inside each school card.</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

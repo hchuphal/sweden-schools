@@ -1,0 +1,5 @@
+services:
+  - type: static_site
+    name: gothenburg-school-guide
+    buildCommand: echo "Static site - no build step"
+    staticPublishPath: .
