@@ -44,6 +44,41 @@ function sourceLinks(school) {
     .join(" · ");
 }
 
+
+function nearbyFitScore(school) {
+  const home = knownAddresses[0];
+  const distance = distanceKm(home, school);
+  const continuityBonus = school.grades === "F–9" ? 8 : 0;
+  const socialContinuityBonus = school.name === "Jättestensskolan" ? 18 : 0;
+  const preferredAreaBonus = ["Herrgårdsskolan", "Taubeskolan", "Lerlyckeskolan", "Innovitaskolan St Jörgen"].includes(school.name) ? 8 : 0;
+  const privateQueuePenalty = school.name === "Fridaskolan Kvillebäcken" ? 35 : 0;
+  return school.qualityScore * 0.52 + school.admissionScore * 0.22 + continuityBonus + socialContinuityBonus + preferredAreaBonus - distance * 3 - privateQueuePenalty;
+}
+
+function sortSchools(list, sortMode) {
+  const copy = [...list];
+  if (sortMode === "admission") {
+    return copy.sort((a, b) => (b.admissionScore - a.admissionScore) || (b.qualityScore - a.qualityScore));
+  }
+  if (sortMode === "nearbyFit") {
+    return copy.sort((a, b) => nearbyFitScore(b) - nearbyFitScore(a));
+  }
+  if (sortMode === "name") {
+    return copy.sort((a, b) => a.name.localeCompare(b.name, "sv"));
+  }
+  return copy.sort((a, b) => (b.qualityScore - a.qualityScore) || (b.admissionScore - a.admissionScore));
+}
+
+function sortDescription(sortMode) {
+  const descriptions = {
+    quality: "Sorted by quality / rating score. This is best for a city-wide view; it does not mean admission is realistic.",
+    nearbyFit: "Sorted for a Långströmsgatan 6 F0 scenario using quality, admission realism, distance, grade continuity and known local preferences.",
+    admission: "Sorted by admission realism. This can put safer-but-lower-rated schools above stronger schools, so use it as a risk view only.",
+    name: "Sorted alphabetically."
+  };
+  return descriptions[sortMode] || descriptions.quality;
+}
+
 function schoolCard(school) {
   const privateBadge = school.type === "Fristående" ? "warn" : "good";
   return `
@@ -69,15 +104,18 @@ function renderDirectory() {
   const q = normalize($("schoolSearch").value);
   const type = $("typeFilter").value;
   const grade = $("gradeFilter").value;
+  const sortMode = $("sortFilter").value;
   const filtered = schools.filter(s => {
     const haystack = normalize(`${s.name} ${s.type} ${s.area} ${s.profile} ${s.grades}`);
     const matchesSearch = !q || haystack.includes(q);
     const matchesType = type === "all" || s.type === type;
     const matchesGrade = grade === "all" || normalize(s.grades).includes(normalize(grade));
     return matchesSearch && matchesType && matchesGrade;
-  }).sort((a, b) => (b.qualityScore + b.admissionScore) - (a.qualityScore + a.admissionScore));
+  });
+  const sorted = sortSchools(filtered, sortMode);
 
-  $("schoolGrid").innerHTML = filtered.map(schoolCard).join("") || `<p>No schools matched your filter.</p>`;
+  $("sortNote").textContent = sortDescription(sortMode);
+  $("schoolGrid").innerHTML = sorted.map(schoolCard).join("") || `<p>No schools matched your filter.</p>`;
 }
 
 function renderNearby() {
@@ -184,7 +222,7 @@ async function init() {
 
   $("schoolNames").innerHTML = schools.map(s => `<option value="${s.name}"></option>`).join("");
 
-  ["schoolSearch", "typeFilter", "gradeFilter"].forEach(id => $(id).addEventListener("input", renderDirectory));
+  ["schoolSearch", "typeFilter", "gradeFilter", "sortFilter"].forEach(id => $(id).addEventListener("input", renderDirectory));
   $("findNearbyBtn").addEventListener("click", renderNearby);
   $("compareBtn").addEventListener("click", renderCompare);
 

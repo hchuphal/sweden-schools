@@ -23,7 +23,7 @@
 
     <section class="hero-content">
       <div>
-        <p class="eyebrow">MVP v0.1 · F0/F–9 · Göteborg</p>
+        <p class="eyebrow">MVP v0.2 · F0/F–9 · Göteborg</p>
         <h1>Find realistic school choices for expat families in Gothenburg.</h1>
         <p class="lede">Search schools, compare ratings, understand municipal versus fristående admissions, and get nearby suggestions from an address.</p>
         <div class="hero-actions">
@@ -53,9 +53,9 @@
       <div class="section-head">
         <div>
           <p class="eyebrow">Directory</p>
-          <h2>Top schools to track</h2>
+          <h2>School directory</h2>
         </div>
-        <p class="section-note">Demo data is seeded from official/public sources and should be verified before application decisions.</p>
+        <p class="section-note">Sort by quality for a city-wide view, or switch to admission / nearby fit. Demo data must be verified before application decisions.</p>
       </div>
 
       <div class="filters">
@@ -80,7 +80,17 @@
             <option value="6–9">6–9</option>
           </select>
         </label>
+        <label>
+          Sort by
+          <select id="sortFilter">
+            <option value="quality" selected>Quality / rating</option>
+            <option value="nearbyFit">Nearby fit: Långströmsgatan F0</option>
+            <option value="admission">Admission realism</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </label>
       </div>
+      <p id="sortNote" class="sort-note"></p>
 
       <div id="schoolGrid" class="school-grid"></div>
     </section>
@@ -151,7 +161,7 @@
   </main>
 
   <footer class="footer">
-    <p>Built as MVP v0.1. Data must be refreshed and verified before live public use.</p>
+    <p>Built as MVP v0.2. Data must be refreshed and verified before live public use.</p>
     <p><a href="./README.md">README</a> · Sources are listed inside each school card.</p>
   </footer>
 

@@ -109,11 +109,12 @@ main { max-width: 1180px; margin: 0 auto; padding: 36px clamp(18px, 4vw, 0px) 80
 .section { margin: 44px 0; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(18px, 3vw, 30px); box-shadow: 0 8px 30px rgba(32,38,48,.06); }
 .section-head { display: flex; justify-content: space-between; gap: 24px; align-items: end; margin-bottom: 24px; }
-.section-note { color: var(--muted); max-width: 440px; line-height: 1.45; margin: 0; }
+.section-note { color: var(--muted); max-width: 520px; line-height: 1.45; margin: 0; }
+.sort-note { color: var(--muted); margin: -8px 0 18px; line-height: 1.45; font-weight: 650; }
 
 .filters, .address-tool, .compare-inputs {
   display: grid;
-  grid-template-columns: minmax(260px, 1fr) minmax(160px, .35fr) minmax(160px, .35fr);
+  grid-template-columns: minmax(260px, 1fr) minmax(150px, .28fr) minmax(150px, .28fr) minmax(210px, .34fr);
   gap: 14px;
   margin-bottom: 22px;
 }
